@@ -3,7 +3,7 @@
 
 [package]
 name = "videostore-plugin"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "GPL-3.0-only"
 description = "The video store for sicompass: a folder of videos as a grid, as a plugin"
